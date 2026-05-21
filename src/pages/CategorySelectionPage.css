@@ -1,0 +1,120 @@
+.category-page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.category-page__header {
+  position: relative;
+  width: 100%;
+  max-width: 36rem;
+}
+
+.category-page__back {
+  position: absolute;
+  top: -1.25rem;
+  left: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent, #f59e0b);
+  text-decoration: none;
+}
+
+.category-page__back:hover,
+.category-page__back:focus-visible {
+  text-decoration: underline;
+}
+
+.category-page__eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent, #f59e0b);
+}
+
+.category-page__title {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+.category-page__subtitle {
+  margin: 0.5rem 0 0;
+  color: var(--muted, #475569);
+}
+
+.category-page__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 50rem;
+}
+
+.category-page__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 1.75rem 1.25rem;
+  border-radius: 1rem;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #e2e8f0);
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -16px rgba(15, 23, 42, 0.16);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.category-page__card:hover,
+.category-page__card:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--accent, #f59e0b);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 16px 32px -18px rgba(15, 23, 42, 0.25);
+}
+
+.category-page__card:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent, #f59e0b) 40%, transparent);
+  outline-offset: 3px;
+}
+
+.category-page__icon {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.category-page__label {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.category-page__count {
+  font-size: 0.9rem;
+  color: var(--muted, #475569);
+}
+
+@media (prefers-color-scheme: dark) {
+  .category-page__card {
+    background: var(--surface, #1e293b);
+    border-color: var(--border, #334155);
+  }
+
+  .category-page__count,
+  .category-page__subtitle {
+    color: var(--muted, #cbd5e1);
+  }
+}
