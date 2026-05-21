@@ -1,0 +1,35 @@
+.placeholder {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.placeholder h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.placeholder p {
+  margin: 0;
+  max-width: 32rem;
+  color: var(--muted);
+}
+
+.placeholder__back {
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.placeholder__back:hover,
+.placeholder__back:focus-visible {
+  text-decoration: underline;
+}
